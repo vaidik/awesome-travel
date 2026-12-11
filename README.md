@@ -17,6 +17,9 @@ travel.
   important places to cover that can help you plan your own itinerary.
   Itineraries can also be found on their websites for free. It's a handy
   resource while traveling to find more details about a place.
+* **[China Abroad Guide][chinaabroadguide]** - practical English travel guide for
+  international visitors in China covering Alipay, WeChat Pay, eSIMs, visa-free
+  transit, and high-speed rail.
 * **[Tripadvisor][4]** - for reviews of restaurants, hotels, BnBs, shops,
   experiences. Also, a really good forum to ask questions from others people
   to plan your next trip. Most probably your questions have already been asked
@@ -123,6 +126,7 @@ Car rental services with global coverage:
 [24]: https://citymapper.com/
 [25]: https://transitapp.com
 [26]: https://transitapp.com/region/toronto#all-regions
+[chinaabroadguide]: https://chinaabroadguide.com
 ## Gear
 
 Useful software and hardware
